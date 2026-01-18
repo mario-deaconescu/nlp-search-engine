@@ -1,10 +1,27 @@
-# NLP Search Engine
+# Search-based Chatbot
 
-## Members:
-- Sabin-Mario Deaconescu
-- Bianca-Daniela Popa
-- Anastasia Ștefănescu
-- David-Constantin Berbece
+# Setup
+ - Create a virtual environment with Python 3.10:
+   `python3.10 -m venv .venv`
+- Activate it
+- Install requirements from backend:
+  `pip install -r search_engine/requirements.txt`
+- Install redis server:
+  * For Linux:
+  
+  `sudo apt update`
+  
+  `sudo apt install redis-server -y`
+
+  * For BREW:
+
+  `brew install redis`
+
+  `brew services start redis`
+
+- Download Ollama from here: `https://ollama.com/download`
+
+  Run Ollama: `ollama run llama3.2`
 
 # How to run:
 
